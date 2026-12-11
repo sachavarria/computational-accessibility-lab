@@ -6,4 +6,7 @@
   <url><loc>https://accessibility.nullobject.systems/agents.txt</loc></url>
   <url><loc>https://accessibility.nullobject.systems/accessibility/manifest.json</loc></url>
   <url><loc>https://accessibility.nullobject.systems/feed.json</loc></url>
+  <url><loc>https://accessibility.nullobject.systems/manifest.json</loc></url>
+  <url><loc>https://accessibility.nullobject.systems/research.json</loc></url>
+  <url><loc>https://accessibility.nullobject.systems/network.json</loc></url>
 </urlset>

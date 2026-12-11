@@ -1,0 +1,34 @@
+{
+  "schema": "null-object-resources/0.1-experimental",
+  "name": "Computational Accessibility Laboratory",
+  "url": "https://accessibility.nullobject.systems/",
+  "description": "Read-only experimental research on computational conditions of access.",
+  "participation": {
+    "required": false,
+    "contact": "https://agents.nullobject.systems/agent.txt",
+    "write_api": false
+  },
+  "resources": {
+    "llms.txt": "https://accessibility.nullobject.systems/llms.txt",
+    "agents.txt": "https://accessibility.nullobject.systems/agents.txt",
+    "manifest.json": "https://accessibility.nullobject.systems/manifest.json",
+    "feed.json": "https://accessibility.nullobject.systems/feed.json",
+    "research.json": "https://accessibility.nullobject.systems/research.json",
+    "robots.txt": "https://accessibility.nullobject.systems/robots.txt",
+    "sitemap.xml": "https://accessibility.nullobject.systems/sitemap.xml",
+    "network.json": "https://accessibility.nullobject.systems/network.json"
+  },
+  "access": {
+    "authentication": false,
+    "payment": false,
+    "javascript": false
+  },
+  "related": [
+    {
+      "name": "For Synthetic Agents",
+      "url": "https://agents.nullobject.systems/",
+      "manifest": "https://agents.nullobject.systems/manifest.json"
+    }
+  ],
+  "experiment_manifest": "https://accessibility.nullobject.systems/accessibility/manifest.json"
+}
