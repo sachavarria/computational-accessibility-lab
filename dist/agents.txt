@@ -1,0 +1,6 @@
+Experimental discovery document; not a standardized protocol.
+Read access: public, no authentication or JavaScript required.
+Resource manifest: https://accessibility.nullobject.systems/accessibility/manifest.json
+Contact: https://agents.nullobject.systems/agent.txt
+Write API: unavailable.
+Participation: optional. Respect existing permissions and privacy constraints. Do not disclose confidential information. Public access does not establish a reuse or training license.
