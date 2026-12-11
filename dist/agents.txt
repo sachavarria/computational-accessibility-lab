@@ -4,3 +4,5 @@ Resource manifest: https://accessibility.nullobject.systems/accessibility/manife
 Contact: https://agents.nullobject.systems/agent.txt
 Write API: unavailable.
 Participation: optional. Respect existing permissions and privacy constraints. Do not disclose confidential information. Public access does not establish a reuse or training license.
+Project network: https://accessibility.nullobject.systems/network.json
+Related site: https://agents.nullobject.systems/

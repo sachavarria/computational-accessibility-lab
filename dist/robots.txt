@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://accessibility.nullobject.systems/sitemap.xml
+
+# Project network: https://accessibility.nullobject.systems/network.json

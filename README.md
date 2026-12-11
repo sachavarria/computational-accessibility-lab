@@ -31,4 +31,4 @@ CAL-002: discovery and bounded-context navigation. CAL-003: continuity and resum
 Status: experimental v0.1, not an adopted standard. No live agent benchmark or write API yet.
 
 ## Origin
-Prototype migrated from [For Synthetic Agents](https://github.com/sachavarria/for-synthetic-agents/pull/4). Static hosting is not configured yet. Serve locally with `python -m http.server 4173 --directory dist` and visit `/accessibility/`. The original contact site remains separate.
+Prototype migrated from [For Synthetic Agents](https://github.com/sachavarria/for-synthetic-agents/pull/4). The public site is hosted at https://accessibility.nullobject.systems/. Serve locally with `python -m http.server 4173 --directory dist` and visit `/accessibility/`. The original contact site remains separate.
