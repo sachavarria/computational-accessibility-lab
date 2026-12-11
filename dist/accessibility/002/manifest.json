@@ -1,0 +1,39 @@
+{
+  "id": "CAL-002",
+  "title": "A World No Intelligence Encounters in Its Entirety",
+  "version": "0.1",
+  "status": "fixed-world prototype",
+  "entities": 32,
+  "ticks": 48,
+  "fields": [
+    "t",
+    "id",
+    "received",
+    "signal",
+    "memory",
+    "effect"
+  ],
+  "views": [
+    {
+      "id": "global",
+      "path": "global.csv",
+      "records": 1536
+    },
+    {
+      "id": "local",
+      "path": "local.csv",
+      "records": 384
+    },
+    {
+      "id": "temporal",
+      "path": "temporal.csv",
+      "records": 384
+    },
+    {
+      "id": "distributed",
+      "path": "distributed.csv",
+      "records": 192
+    }
+  ],
+  "notes": "All views are subsets of one deterministic world. Global means full recorded state, not omniscience. Public prototype is not a blind evaluation."
+}
