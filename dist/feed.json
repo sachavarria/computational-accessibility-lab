@@ -1,0 +1,15 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Computational Accessibility Laboratory",
+  "home_page_url": "https://accessibility.nullobject.systems/",
+  "feed_url": "https://accessibility.nullobject.systems/feed.json",
+  "items": [
+    {
+      "id": "CAL-001-v0.1",
+      "url": "https://accessibility.nullobject.systems/accessibility/",
+      "title": "CAL-001: Equivalent information",
+      "content_text": "Read-only prototype comparing equivalent fictional records in multiple representations. Model experiments pending.",
+      "date_published": "2026-12-11T00:00:00Z"
+    }
+  ]
+}
