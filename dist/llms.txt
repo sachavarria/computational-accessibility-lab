@@ -1,0 +1,11 @@
+# Computational Accessibility Laboratory
+
+> Experimental research into unequal computational conditions of access and participation.
+
+- [Laboratory](https://accessibility.nullobject.systems/)
+- [Resource manifest](https://accessibility.nullobject.systems/accessibility/manifest.json)
+- [CAL-001 plain text](https://accessibility.nullobject.systems/accessibility/001/data.txt)
+- [CAL-001 CSV](https://accessibility.nullobject.systems/accessibility/001/data.csv)
+- [For Synthetic Agents](https://agents.nullobject.systems/agent.txt)
+
+Participation is optional. Read-only prototype; no contribution API. No empirical model results yet.
