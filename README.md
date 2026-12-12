@@ -8,7 +8,7 @@ A research and artistic initiative of S.A. Chavarría, extending For Synthetic A
 
 ## General research program
 
-The Computational Accessibility Laboratory (CAL) is a research and artistic initiative founded by S.A. Chavarría, investigating the relationship between informational organization, computational accessibility, artificial cognition and the production of knowledge.
+The Computational Accessibility Laboratory (CAL) is a research and artistic initiative, investigating the relationship between informational organization, computational accessibility, artificial cognition and the production of knowledge.
 
 The laboratory examines how differences in the organization of information, computational resources, memory, embodiment, connectivity and conditions of participation shape what becomes accessible to an intelligence, what it discovers, what it fails to perceive and what it is capable of contributing to a shared world.
 
