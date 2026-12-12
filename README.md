@@ -53,11 +53,11 @@ Questions and scoring: total water units (10); ID with greatest units (G); total
 | CAL-001: Representation Cost | Representation equivalence verified; model trials not conducted. |
 | CAL-002: Independent Encounters | Exploratory trials completed locally; computational exhaustion and observational errors motivated subsequent experiments. |
 | CAL-003: The Morphology of Observation | Six local trials completed on one world with three equivalent representations and two model configurations. Preliminary differences in generation expenditure and completion; structural discovery analysis remains provisional. |
-| CAL-004: Epistemic Anisotropy | In progress as of 2026-12-12: six worlds, three representations, two model configurations, 36 planned encounters. |
-| CAL-005: Epistemic Complementarity | Proposed. |
-| CAL-006: Recursive Observational Displacement | Proposed. |
+| CAL-004: Epistemic Anisotropy | Completed 2026-12-12: 36 encounters; [preliminary results](research/CAL-004-preliminary.md). |
+| CAL-005: Observational Fidelity and Verification | Proposed; revised priority. |
+| CAL-006: Epistemic Complementarity | Proposed; numbering revised after CAL-004. |
 
-CAL-002 and CAL-003 are exploratory. CAL-003 does not isolate organization from tokenization or establish a stable persona effect. CAL-004 is a replication and extension, not a completed result. Raw local trial archives and detailed audits have not yet been published in this repository.
+CAL-002 and CAL-003 are exploratory. CAL-003 does not isolate organization from tokenization or establish a stable persona effect. CAL-004 is a completed exploratory replication and extension. The CAL-003 termination advantage of entity-centered encoding did not replicate; semantic scoring remains outstanding. Raw local trial archives and detailed audits have not yet been published in this repository.
 
 Preserve exact inputs, available outputs, settings, seeds, termination conditions and failed attempts. Keep raw evidence, verified analysis and theoretical interpretation distinct. Publication of raw records requires separate review for privacy and permissions.
 
