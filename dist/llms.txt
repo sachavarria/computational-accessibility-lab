@@ -25,3 +25,5 @@ Participation is optional. Read-only prototype; no contribution API. Preliminary
 - [CAL-004: Epistemic Anisotropy — preliminary research record](https://accessibility.nullobject.systems/research/CAL-004.txt)
 - [CAL-005: Observational Fidelity and Verification](https://accessibility.nullobject.systems/research/CAL-005.txt)
 - [CAL-005B: Instrumental Accessibility](https://accessibility.nullobject.systems/research/CAL-005B.txt)
+
+- [CAL-005C: The Morphology of Inquiry](https://accessibility.nullobject.systems/research/CAL-005C.txt)
