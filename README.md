@@ -56,7 +56,7 @@ Questions and scoring: total water units (10); ID with greatest units (G); total
 | CAL-004: Epistemic Anisotropy | Completed 2026-12-12: 36 encounters; [preliminary results](research/CAL-004-preliminary.md). |
 | CAL-005: Observational Fidelity and Verification | Eight encounters completed; [preliminary results](research/CAL-005-preliminary.md). |
 | CAL-005B: Instrumental Accessibility | Six encounters completed; [preliminary results](research/CAL-005B-preliminary.md). |
-| CAL-005C: The Morphology of Inquiry | Proposed; demonstration-content controls. |
+| CAL-005C: The Morphology of Inquiry | Ten encounters completed; [preliminary results](research/CAL-005C-preliminary.md). |
 | CAL-006: Epistemic Complementarity | Proposed; numbering revised after CAL-004. |
 
 CAL-002 and CAL-003 are exploratory. CAL-003 does not isolate organization from tokenization or establish a stable persona effect. CAL-004 is a completed exploratory replication and extension. The CAL-003 termination advantage of entity-centered encoding did not replicate; semantic scoring remains outstanding. Raw local trial archives and detailed audits have not yet been published in this repository.
