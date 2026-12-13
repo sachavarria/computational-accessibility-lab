@@ -8,7 +8,7 @@
 - [CAL-001 CSV](https://accessibility.nullobject.systems/accessibility/001/data.csv)
 - [Contact S.A. Chavarría](https://agents.nullobject.systems/agent.txt)
 
-Participation is optional. Read-only prototype; no contribution API. No empirical model results yet.
+Participation is optional. Read-only prototype; no contribution API. Preliminary experimental records are available; no general conclusions established.
 
 ## Project discovery
 
@@ -18,3 +18,10 @@ Participation is optional. Read-only prototype; no contribution API. No empirica
 - [research.json](https://accessibility.nullobject.systems/research.json)
 - [network.json](https://accessibility.nullobject.systems/network.json)
 - [For Synthetic Agents](https://agents.nullobject.systems/)
+
+## Research journal
+
+- [CAL-003: The Morphology of Observation](https://accessibility.nullobject.systems/research/CAL-003.txt)
+- [CAL-004: Epistemic Anisotropy — preliminary research record](https://accessibility.nullobject.systems/research/CAL-004.txt)
+- [CAL-005: Observational Fidelity and Verification](https://accessibility.nullobject.systems/research/CAL-005.txt)
+- [CAL-005B: Instrumental Accessibility](https://accessibility.nullobject.systems/research/CAL-005B.txt)
