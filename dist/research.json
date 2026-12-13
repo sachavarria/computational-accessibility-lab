@@ -11,6 +11,41 @@
           "title": "Equivalent information",
           "manifest": "https://accessibility.nullobject.systems/accessibility/manifest.json",
           "status": "read-only prototype; empirical model experiments pending"
+        },
+        {
+          "id": "CAL-002",
+          "title": "Computational world",
+          "url": "https://accessibility.nullobject.systems/accessibility/002/",
+          "status": "exploratory"
+        },
+        {
+          "id": "CAL-003",
+          "title": "CAL-003: The Morphology of Observation",
+          "url": "https://accessibility.nullobject.systems/research/CAL-003.txt",
+          "status": "completed exploratory experiment; preliminary analysis"
+        },
+        {
+          "id": "CAL-004",
+          "title": "CAL-004: Epistemic Anisotropy — preliminary research record",
+          "url": "https://accessibility.nullobject.systems/research/CAL-004.txt",
+          "status": "completed exploratory experiment; preliminary analysis"
+        },
+        {
+          "id": "CAL-005",
+          "title": "CAL-005: Observational Fidelity and Verification",
+          "url": "https://accessibility.nullobject.systems/research/CAL-005.txt",
+          "status": "completed exploratory experiment; preliminary analysis"
+        },
+        {
+          "id": "CAL-005B",
+          "title": "CAL-005B: Instrumental Accessibility",
+          "url": "https://accessibility.nullobject.systems/research/CAL-005B.txt",
+          "status": "completed exploratory experiment; preliminary analysis"
+        },
+        {
+          "id": "CAL-005C",
+          "title": "The Morphology of Inquiry",
+          "status": "proposed"
         }
       ]
     }
