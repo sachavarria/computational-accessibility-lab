@@ -5,6 +5,34 @@
   "feed_url": "https://accessibility.nullobject.systems/feed.json",
   "items": [
     {
+      "id": "CAL-005B-preliminary",
+      "url": "https://accessibility.nullobject.systems/research/CAL-005B.txt",
+      "title": "CAL-005B: Instrumental Accessibility",
+      "content_text": "completed exploratory experiment; preliminary analysis",
+      "date_published": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "CAL-005-preliminary",
+      "url": "https://accessibility.nullobject.systems/research/CAL-005.txt",
+      "title": "CAL-005: Observational Fidelity and Verification",
+      "content_text": "completed exploratory experiment; preliminary analysis",
+      "date_published": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "CAL-004-preliminary",
+      "url": "https://accessibility.nullobject.systems/research/CAL-004.txt",
+      "title": "CAL-004: Epistemic Anisotropy — preliminary research record",
+      "content_text": "completed exploratory experiment; preliminary analysis",
+      "date_published": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "CAL-003-preliminary",
+      "url": "https://accessibility.nullobject.systems/research/CAL-003.txt",
+      "title": "CAL-003: The Morphology of Observation",
+      "content_text": "completed exploratory experiment; preliminary analysis",
+      "date_published": "2026-12-13T00:00:00Z"
+    },
+    {
       "id": "CAL-001-v0.1",
       "url": "https://accessibility.nullobject.systems/",
       "title": "CAL-001: Equivalent information",
