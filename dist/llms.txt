@@ -27,3 +27,5 @@ Participation is optional. Read-only prototype; no contribution API. Preliminary
 - [CAL-005B: Instrumental Accessibility](https://accessibility.nullobject.systems/research/CAL-005B.txt)
 
 - [CAL-005C: The Morphology of Inquiry](https://accessibility.nullobject.systems/research/CAL-005C.txt)
+
+- [CAL-005D: Semantic Attractors of Inquiry](https://accessibility.nullobject.systems/research/CAL-005D.txt)
