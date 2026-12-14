@@ -47,6 +47,12 @@
           "title": "The Morphology of Inquiry",
           "status": "completed exploratory pilot; preliminary analysis",
           "url": "https://accessibility.nullobject.systems/research/CAL-005C.txt"
+        },
+        {
+          "id": "CAL-005D",
+          "title": "Semantic Attractors of Inquiry",
+          "url": "https://accessibility.nullobject.systems/research/CAL-005D.txt",
+          "status": "completed exploratory pilot; preliminary analysis"
         }
       ]
     }
