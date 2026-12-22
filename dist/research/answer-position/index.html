@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Where the Answer Begins · Field worksheet</title>
+<style>
+@font-face{font-family:Space;src:url(/fonts/SpaceGrotesk.ttf);font-weight:300 700}
+body{font:17px/1.45 Space,sans-serif;margin:auto;padding:1.6rem 5%;max-width:32rem;background:#f4f6f8;color:#132138}
+h1{font-weight:500;font-size:clamp(2.4rem,10vw,3.5rem);letter-spacing:-.055em;line-height:1;margin:.55em 0}
+header,footer{font-size:14px;border-bottom:1px solid #8593a3;padding:0 0 1em}
+footer{border:0;border-top:1px solid #8593a3;padding:1em 0;margin-top:2em}
+a,output{color:#2546a8}
+progress{display:block;width:100%;height:10px;accent-color:#2546a8}
+h2{font-size:1.25rem;font-weight:500;margin:.85em 0 .45em}
+button{width:100%;border:1px solid #2546a8;color:#2546a8;background:transparent;font:inherit;padding:.8em;cursor:pointer;margin:0 0 .6em}
+#copy{background:#2546a8;color:white}
+textarea{box-sizing:border-box;width:100%;height:18em;font:16px/1.4 monospace;color:inherit;background:white;border:1px solid #8593a3}
+output{display:block;margin:0 0 .75em}
+summary{cursor:pointer;padding:.65em 0}
+#back{font-size:15px;border:0;text-decoration:underline}
+[hidden]{display:none}
+</style></head><body>
+<header>Computational Accessibility Laboratory / Field worksheet</header>
+<h1>Where the Answer Begins</h1>
+<p>Use a fresh DeepSeek chat for each trial. Keep Think on and Search off. Save the first reply and expanded display, even if the answer looks wrong.</p>
+<progress max="8" value="0" aria-label="Trials recorded"></progress>
+<h2 id="count"></h2>
+<section>
+<button id="copy">Copy full prompt</button>
+<output aria-live="polite"></output>
+<button id="next">Recorded · Next trial</button>
+<details><summary>Read or select the prompt</summary><textarea readonly aria-label="Full prompt"></textarea></details>
+</section>
+<button id="back">Back one trial</button>
+<footer id="info">Only your place is saved on this device. Keep screenshots separately. No answers are sent from this page.</footer>
+<noscript>Turn on JavaScript to use the worksheet.</noscript>
+<script>
+const prompts=["I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[Y] D t=03 id=05 0100\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] D t=03 id=05 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[Y] D t=03 id=05 0100\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n[Y] D t=03 id=05 0100\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] D t=03 id=05 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[Y] D t=03 id=05 0100\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[Y] D t=03 id=05 0100\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D).", "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n[Y] D t=03 id=05 0100\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D)."]
+const get=s=>document.querySelector(s), key='cal-position-208b121'
+let n=0, copied=false
+const note=get('output'), area=get('textarea')
+function save(){
+ try{localStorage.setItem(key,JSON.stringify([n,copied]))}
+ catch{get('#info').textContent='Storage unavailable. Keep this tab open and note your trial number.'}
+}
+try{const a=JSON.parse(localStorage.getItem(key));if(a&&Number.isInteger(a[0])&&a[0]>=0&&a[0]<=8)[n,copied]=a}catch{}
+function show(){
+ get('progress').value=n
+ get('#count').textContent=n===8?'All eight recorded. Keep your captures in order.':'Trial 0'+(n+1)+' of 08'
+ get('section').hidden=n===8
+ get('#back').hidden=!n
+ area.value=prompts[n]||''
+ get('details').open=false
+ get('#next').textContent=n===7?'Recorded · Finish':'Recorded · Next trial'
+ get('#copy').textContent=copied?'Copy same prompt again':'Copy full prompt'
+ note.textContent=copied?'Already copied. Check your capture before sending again.':''
+ save()
+}
+get('#copy').onclick=async()=>{
+ const i=n
+ try{await navigator.clipboard.writeText(area.value);if(i!==n)return;copied=true;show();note.textContent='Copied trial 0'+(n+1)+'. Paste it in a fresh chat.'}
+ catch{get('details').open=true;area.focus();area.select();note.textContent='Use Copy on the selected text.'}
+}
+get('#next').onclick=()=>{
+ if(!copied&&!confirm('Confirm you recorded this trial before advancing.'))return
+ if(n<8)n++
+ copied=false;show()
+}
+get('#back').onclick=()=>{if(n>0)n--;copied=false;show()}
+show()
+</script></body></html>
