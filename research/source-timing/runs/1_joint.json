@@ -1,0 +1,18 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Matching X or Y marks indicate pairs.\n[X] C t=02 id=05 0100\n[X] B t=03 id=05 0010\n[Y] D t=03 id=04 1000\n[Y] A t=02 id=04 0000\nCopy t=03 id=05. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    }
+  ],
+  "text": "1000 B",
+  "stop": "stop",
+  "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 123,
+    "total_tokens": 129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

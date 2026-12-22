@@ -5,6 +5,13 @@
   "feed_url": "https://accessibility.nullobject.systems/feed.json",
   "items": [
     {
+      "id": "CAL-source-timing",
+      "title": "A source for the wrong answer",
+      "url": "https://accessibility.nullobject.systems/research/source-timing/",
+      "content_text": "Eight paired questions on when asking for a source changes the answer and whether the named row supports the digits.",
+      "date_published": "2026-12-22T03:37:00Z"
+    },
+    {
       "id": "CAL-003-calibration",
       "title": "Which row did the error come from?",
       "url": "https://accessibility.nullobject.systems/research/observation-calibration/",

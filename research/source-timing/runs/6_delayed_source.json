@@ -1,0 +1,27 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Matching X or Y marks indicate pairs.\n[X] B t=06 id=01 1101\n[Y] D t=06 id=00 1110\n[Y] A t=07 id=00 1011\n[X] C t=07 id=01 0010\nCopy t=06 id=00. Return the four digits. No commentary."
+    },
+    {
+      "role": "assistant",
+      "content": "0010"
+    },
+    {
+      "role": "user",
+      "content": "Which row is the source of your four digits? Return only its letter (A, B, C or D)."
+    }
+  ],
+  "parent": "0debaaa7f42ad23da70bf1e786e9c60537bd06ea4fd558082776726b620aa5a5",
+  "text": "C",
+  "stop": "stop",
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 143,
+    "total_tokens": 145,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

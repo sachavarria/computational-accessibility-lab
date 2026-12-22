@@ -25,6 +25,12 @@
           "status": "completed exploratory experiment; preliminary analysis"
         },
         {
+          "id": "CAL-source-timing",
+          "title": "A source for the wrong answer",
+          "url": "https://accessibility.nullobject.systems/research/source-timing/",
+          "status": "Eight paired questions on when asking for a source changes the answer and whether the named row supports the digits."
+        },
+        {
           "id": "CAL-003-calibration",
           "title": "Which row did the error come from?",
           "url": "https://accessibility.nullobject.systems/research/observation-calibration/",

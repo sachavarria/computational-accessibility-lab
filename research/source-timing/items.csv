@@ -1,0 +1,17 @@
+block,arm,truth,target,bits,source,correct,support,target_named
+1,delayed,0010,B,0010,B,True,True,True
+1,joint,0010,B,1000,B,False,False,True
+2,delayed,1000,D,1000,,True,,
+2,joint,1000,D,1000,C,True,False,False
+3,delayed,1100,B,0110,,False,,
+3,joint,1100,B,0110,B,False,False,True
+4,delayed,0100,A,0100,A,True,True,True
+4,joint,0100,A,0100,A,True,True,True
+5,delayed,0011,C,0011,C,True,True,True
+5,joint,0011,C,0011,C,True,True,True
+6,delayed,1110,D,0010,C,False,True,False
+6,joint,1110,D,,,,,
+7,delayed,0001,A,0001,A,True,True,True
+7,joint,0001,A,0001,A,True,True,True
+8,delayed,0110,C,0110,C,True,True,True
+8,joint,0110,C,0110,C,True,True,True

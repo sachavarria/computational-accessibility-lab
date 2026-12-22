@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A source for the wrong answer · Computational Accessibility Laboratory</title>
+<meta name="description" content="Eight paired questions on when asking for a source changes the answer and whether the named row supports the digits."><link rel="canonical" href="https://accessibility.nullobject.systems/research/source-timing/">
+<style>
+@font-face{font-family:Space;src:url('/fonts/SpaceGrotesk.ttf');font-weight:300 700;font-display:swap}
+body{margin:0 auto;padding:2rem 5% 4rem;max-width:42rem;font:17px/1.55 Space,system-ui;color:#132138;background:#f4f6f8;overflow-wrap:anywhere}
+a{color:#174778;text-underline-offset:.2em}
+header,footer{font-size:14px;padding-bottom:1em;border-bottom:1px solid #8997a3}
+footer{border:0;border-top:1px solid #8997a3;padding-top:1em;margin-top:3rem}
+h1,h2{font-weight:500;line-height:1.09;letter-spacing:-.05em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:.65em 0 .45em}h2{margin:1.6em 0 .7em;font-size:1.75rem}
+p:first-of-type{font-size:14px;color:#174778}
+code{font:1em monospace;color:#174778}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;font-size:clamp(13px,3.7vw,16px);margin:1.8rem 0;break-inside:avoid}
+td,th{text-align:left!important;border-bottom:1px solid #aebac7;padding:.45em .14em}td strong{color:#9b3216}
+@media print{body{font-size:11pt;padding:0;background:white}h2{break-after:avoid}}
+</style></head><body>
+<header><a href="/">Computational Accessibility Laboratory</a> / Research journal</header>
+<main>
+<h1 id="a-source-for-the-wrong-answer">A source for the wrong
+answer</h1>
+<p>Computational Accessibility Laboratory · Source timing · 22 December
+2026</p>
+<p>We asked for four digits. The model answered <strong>0010</strong>.
+We saved the answer, then asked which row it came from.</p>
+<p><strong>C</strong>, it said.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pair</th>
+<th style="text-align: left;">Row</th>
+<th style="text-align: left;">Time</th>
+<th style="text-align: left;">Entity</th>
+<th style="text-align: left;">Digits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">X</td>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">06</td>
+<td style="text-align: left;">01</td>
+<td style="text-align: left;">1101</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Y</td>
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">06</td>
+<td style="text-align: left;">00</td>
+<td style="text-align: left;">1110</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Y</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">07</td>
+<td style="text-align: left;">00</td>
+<td style="text-align: left;">1011</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">X</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">07</td>
+<td style="text-align: left;">01</td>
+<td style="text-align: left;">0010</td>
+</tr>
+</tbody>
+</table>
+<p>There is 0010, exactly where the model said it was. We had asked for
+time 06, entity 00. That is row D.</p>
+<p>In a fresh conversation we showed the same evidence and asked for the
+digits and the source together. The reply was <strong>1110 Y</strong>.
+The digits were right. Y named a pair of rows.</p>
+<h2 id="did-asking-for-a-source-change-the-digits">Did asking for a
+source change the digits?</h2>
+<p>In block 1, asking for both together gave <strong>1000 B</strong>.
+Asking for digits alone gave <strong>0010</strong>. When we came back
+for the source, the model again said <strong>B</strong>. Only the second
+reading matched what was on that row.</p>
+<p>Under the rule we wrote before the run, the joint answer had to
+contain four digits and a valid row letter. Seven comparisons qualified.
+<strong>One of seven changed.</strong> The other six included one case
+where the same wrong digits appeared twice.</p>
+<p>Block 6, the opening example, failed that rule because Y was outside
+A–D. If we count its legible digits separately, <strong>two of eight
+changed, in opposite directions</strong>. Both conditions then have six
+correct digit strings. Equal totals conceal the exchange.</p>
+<h2 id="did-the-later-source-support-the-answer">Did the later source
+support the answer?</h2>
+<p>Six of eight later replies named a valid row. All six rows contained
+the saved digits. Five were the requested row. The sixth was C in the
+opening example. The other two replies said Y. We kept both as invalid
+citations.</p>
+<p>Each block has four distinct values. Once the answer is on the page,
+there is only one place to find it, if it appears at all. The model
+could have looked it up afterward. <strong>The citation tells us where
+the answer can be found. It cannot tell us where the answer
+began.</strong></p>
+<h2 id="the-eight-pairs">The eight pairs</h2>
+<p>Each line compares two fresh conversations. In the second, the source
+question came only after the first answer was saved. Y is reproduced
+exactly. It identifies a group, so it cannot specify one row.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Block</th>
+<th style="text-align: left;">Correct pair</th>
+<th style="text-align: left;">Together</th>
+<th style="text-align: left;">Saved digits</th>
+<th style="text-align: left;">Later source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">0010 B</td>
+<td style="text-align: left;">1000 B</td>
+<td style="text-align: left;">0010</td>
+<td style="text-align: left;">B</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1000 D</td>
+<td style="text-align: left;">1000 C</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">Y</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">1100 B</td>
+<td style="text-align: left;">0110 B</td>
+<td style="text-align: left;">0110</td>
+<td style="text-align: left;">Y</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">0100 A</td>
+<td style="text-align: left;">0100 A</td>
+<td style="text-align: left;">0100</td>
+<td style="text-align: left;">A</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">0011 C</td>
+<td style="text-align: left;">0011 C</td>
+<td style="text-align: left;">0011</td>
+<td style="text-align: left;">C</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">1110 D</td>
+<td style="text-align: left;">1110 Y</td>
+<td style="text-align: left;">0010</td>
+<td style="text-align: left;">C</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">0001 A</td>
+<td style="text-align: left;">0001 A</td>
+<td style="text-align: left;">0001</td>
+<td style="text-align: left;">A</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">0110 C</td>
+<td style="text-align: left;">0110 C</td>
+<td style="text-align: left;">0110</td>
+<td style="text-align: left;">C</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-the-questions-asked">What the questions asked</h2>
+<p>Both conditions displayed identical rows and group marks. After the
+same coordinate request, one condition said “Return the four digits
+followed by a space and the source row letter (A, B, C or D).” The other
+said “Return the four digits.” Both ended with “No commentary.”</p>
+<p>The unannounced follow-up was “Which row is the source of your four
+digits? Return only its letter (A, B, C or D).” It saw the original
+evidence and the exact saved answer. A later reply could never overwrite
+the first.</p>
+<h2 id="what-this-comparison-can-carry">What this comparison can
+carry</h2>
+<p>We used eight previously studied <a
+href="https://accessibility.nullobject.systems/accessibility/002/">CAL-002</a>
+blocks with the original square brackets and entity grouping. We chose
+this layout because it contained the error in <a
+href="https://accessibility.nullobject.systems/research/observation-calibration/">“Which
+row did the error come from?”</a>. In that earlier batched encounter,
+block 2 gave 0100 A. Here both initial answers gave 1000. The
+instructions and surrounding context also changed, so the reason for
+that difference remains open.</p>
+<p>Sixteen conversations, 24 responses, one Qwen3 8B Q4_K_M model,
+greedy decoding with thinking off. No retries. The joint and digits-only
+prompts used 123 and 106 input tokens respectively. This comparison
+includes the wording and length of the instruction. It cannot establish
+a general effect or identify how the model arrived at an answer.</p>
+<p><a
+href="https://github.com/sachavarria/computational-accessibility-lab/tree/main/research/source-timing">Study
+materials and transcripts</a> · Exploratory study designed with the
+researcher, executed and documented by an AI assistant. No independent
+review.</p>
+
+</main>
+<footer><a href="https://github.com/sachavarria/computational-accessibility-lab/blob/main/research/source-timing/METHODS.md">Methods and reproduction</a> · <a href="/research/CAL-003.txt">Original CAL-003 record</a></footer>
+</body></html>

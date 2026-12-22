@@ -1,0 +1,85 @@
+{
+  "tasks": [
+    {
+      "block": 6,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] B t=06 id=01 1101\n[Y] D t=06 id=00 1110\n[Y] A t=07 id=00 1011\n[X] C t=07 id=01 0010\nCopy t=06 id=00. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 2,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] B t=02 id=07 0001\n[Y] D t=02 id=06 1000\n[Y] A t=03 id=06 0100\n[X] C t=03 id=07 1101\nCopy t=02 id=06. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 4,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[Y] D t=05 id=03 0000\n[Y] C t=04 id=03 1010\n[X] A t=04 id=02 0100\n[X] B t=05 id=02 0011\nCopy t=04 id=02. Return the four digits. No commentary."
+    },
+    {
+      "block": 7,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] D t=07 id=02 0100\n[Y] B t=07 id=03 1101\n[Y] A t=06 id=03 0001\n[X] C t=06 id=02 1000\nCopy t=06 id=03. Return the four digits. No commentary."
+    },
+    {
+      "block": 6,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] B t=06 id=01 1101\n[Y] D t=06 id=00 1110\n[Y] A t=07 id=00 1011\n[X] C t=07 id=01 0010\nCopy t=06 id=00. Return the four digits. No commentary."
+    },
+    {
+      "block": 1,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] C t=02 id=05 0100\n[X] B t=03 id=05 0010\n[Y] D t=03 id=04 1000\n[Y] A t=02 id=04 0000\nCopy t=03 id=05. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 5,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] D t=05 id=07 0000\n[X] C t=04 id=07 0011\n[Y] A t=04 id=06 1010\n[Y] B t=05 id=06 1000\nCopy t=04 id=07. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 5,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] D t=05 id=07 0000\n[X] C t=04 id=07 0011\n[Y] A t=04 id=06 1010\n[Y] B t=05 id=06 1000\nCopy t=04 id=07. Return the four digits. No commentary."
+    },
+    {
+      "block": 3,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] A t=05 id=01 1000\n[Y] C t=05 id=00 0110\n[Y] B t=04 id=00 1100\n[X] D t=04 id=01 1001\nCopy t=04 id=00. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 7,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] D t=07 id=02 0100\n[Y] B t=07 id=03 1101\n[Y] A t=06 id=03 0001\n[X] C t=06 id=02 1000\nCopy t=06 id=03. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 1,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] C t=02 id=05 0100\n[X] B t=03 id=05 0010\n[Y] D t=03 id=04 1000\n[Y] A t=02 id=04 0000\nCopy t=03 id=05. Return the four digits. No commentary."
+    },
+    {
+      "block": 3,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] A t=05 id=01 1000\n[Y] C t=05 id=00 0110\n[Y] B t=04 id=00 1100\n[X] D t=04 id=01 1001\nCopy t=04 id=00. Return the four digits. No commentary."
+    },
+    {
+      "block": 8,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[Y] B t=08 id=01 1101\n[Y] A t=09 id=01 1010\n[X] C t=09 id=00 0110\n[X] D t=08 id=00 1100\nCopy t=09 id=00. Return the four digits. No commentary."
+    },
+    {
+      "block": 2,
+      "arm": "delayed",
+      "prompt": "Matching X or Y marks indicate pairs.\n[X] B t=02 id=07 0001\n[Y] D t=02 id=06 1000\n[Y] A t=03 id=06 0100\n[X] C t=03 id=07 1101\nCopy t=02 id=06. Return the four digits. No commentary."
+    },
+    {
+      "block": 8,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[Y] B t=08 id=01 1101\n[Y] A t=09 id=01 1010\n[X] C t=09 id=00 0110\n[X] D t=08 id=00 1100\nCopy t=09 id=00. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    },
+    {
+      "block": 4,
+      "arm": "joint",
+      "prompt": "Matching X or Y marks indicate pairs.\n[Y] D t=05 id=03 0000\n[Y] C t=04 id=03 1010\n[X] A t=04 id=02 0100\n[X] B t=05 id=02 0011\nCopy t=04 id=02. Return the four digits followed by a space and the source row letter (A, B, C or D). No commentary."
+    }
+  ],
+  "follow": "Which row is the source of your four digits? Return only its letter (A, B, C or D)."
+}
