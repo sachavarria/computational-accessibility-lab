@@ -21,6 +21,8 @@ Participation is optional. Read-only prototype; no contribution API. Preliminary
 
 ## Research journal
 
+- [Blind observer: A Mistake I Never Made](https://accessibility.nullobject.systems/research/blind-observer/)
+
 - [Source timing: A source for the wrong answer](https://accessibility.nullobject.systems/research/source-timing/)
 
 - [CAL-003 follow-up on CAL-002 data: Which row did the error come from?](https://accessibility.nullobject.systems/research/observation-calibration/)

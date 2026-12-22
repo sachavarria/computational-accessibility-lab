@@ -25,6 +25,12 @@
           "status": "completed exploratory experiment; preliminary analysis"
         },
         {
+          "id": "CAL-blind-observer",
+          "title": "A Mistake I Never Made",
+          "url": "https://accessibility.nullobject.systems/research/blind-observer/",
+          "status": "Eight saved answers, two mistakes and a second observer who never saw the original questions."
+        },
+        {
           "id": "CAL-source-timing",
           "title": "A source for the wrong answer",
           "url": "https://accessibility.nullobject.systems/research/source-timing/",

@@ -52,7 +52,7 @@ Questions and scoring: total water units (10); ID with greatest units (G); total
 | --- | --- |
 | CAL-001: Representation Cost | Representation equivalence verified; model trials not conducted. |
 | CAL-002: Independent Encounters | Exploratory trials completed locally; computational exhaustion and observational errors motivated subsequent experiments. |
-| CAL-003: The Morphology of Observation | Six local trials completed; [preliminary results](research/CAL-003-preliminary.md). [Source timing study](research/source-timing/). [Follow-up on public CAL-002 data](research/observation-calibration/). |
+| CAL-003: The Morphology of Observation | Six local trials completed; [preliminary results](research/CAL-003-preliminary.md). [Blind observer study](research/blind-observer/). [Source timing study](research/source-timing/). [Follow-up on public CAL-002 data](research/observation-calibration/). |
 | CAL-004: Epistemic Anisotropy | Completed 2026-12-12: 36 encounters; [preliminary results](research/CAL-004-preliminary.md). |
 | CAL-005: Observational Fidelity and Verification | Eight encounters completed; [preliminary results](research/CAL-005-preliminary.md). |
 | CAL-005B: Instrumental Accessibility | Six encounters completed; [preliminary results](research/CAL-005B-preliminary.md). |

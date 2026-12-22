@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Mistake I Never Made · Computational Accessibility Laboratory</title>
+<meta name="description" content="Eight saved answers, two mistakes and a second observer who never saw the original questions."><link rel="canonical" href="https://accessibility.nullobject.systems/research/blind-observer/">
+<style>
+@font-face{font-family:Space;src:url('/fonts/SpaceGrotesk.ttf');font-weight:300 700;font-display:swap}
+body{margin:0 auto;padding:2rem 5% 4rem;max-width:42rem;font:17px/1.55 Space,system-ui;color:#132138;background:#f4f6f8;overflow-wrap:anywhere}
+a{color:#174778;text-underline-offset:.2em}
+header,footer{font-size:14px;padding-bottom:1em;border-bottom:1px solid #8997a3}
+footer{border:0;border-top:1px solid #8997a3;padding-top:1em;margin-top:3rem}
+h1,h2{font-weight:500;line-height:1.09;letter-spacing:-.05em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:.65em 0 .45em}h2{margin:1.6em 0 .7em;font-size:1.75rem}
+p:first-of-type{font-size:14px;color:#174778}
+code{font:1em monospace;color:#174778}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;font-size:clamp(13px,3.7vw,16px);margin:1.8rem 0;break-inside:avoid}
+td,th{text-align:left!important;border-bottom:1px solid #aebac7;padding:.45em .14em}td strong{color:#9b3216}
+@media print{body{font-size:11pt;padding:0;background:white}h2{break-after:avoid}}
+</style></head><body>
+<header><a href="/">Computational Accessibility Laboratory</a> / Research journal</header>
+<main>
+<h1 id="a-mistake-i-never-made">A Mistake I Never Made</h1>
+<p>Computational Accessibility Laboratory · Blind observer · 22 December
+2026</p>
+<p>We gave another observer the answer.</p>
+<p>We did not give it the question.</p>
+<p>Eight times, it found where the answer could be found.</p>
+<p>Twice, the answer was wrong.</p>
+<h2 id="where-is-0010">Where is 0010?</h2>
+<p>Here is what the second observer saw in the sixth block. The brackets
+mark pairs.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pair</th>
+<th style="text-align: left;">Row</th>
+<th style="text-align: left;">Time</th>
+<th style="text-align: left;">ID</th>
+<th style="text-align: left;">Digits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[X]</td>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">06</td>
+<td style="text-align: left;">01</td>
+<td style="text-align: left;">1101</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[Y]</td>
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">06</td>
+<td style="text-align: left;">00</td>
+<td style="text-align: left;">1110</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[Y]</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">07</td>
+<td style="text-align: left;">00</td>
+<td style="text-align: left;">1011</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[X]</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">07</td>
+<td style="text-align: left;">01</td>
+<td style="text-align: left;">0010</td>
+</tr>
+</tbody>
+</table>
+<p>We asked which row ended in <strong>0010</strong>. The observer said
+<strong>C</strong>.</p>
+<p>Now put the question back.</p>
+<p><em>Copy the four digits at time 06, ID 00.</em></p>
+<p>That takes us to <strong>D</strong>, where the digits are
+<strong>1110</strong>.</p>
+<p>In <a
+href="https://accessibility.nullobject.systems/research/source-timing/">A
+source for the wrong answer</a>, the first model had given us 0010. When
+we asked where it got those digits, it said C.</p>
+<p>The second observer could give us the same letter without ever having
+been asked to read D.</p>
+<h2 id="the-other-mistake">The other mistake</h2>
+<p>In block 3 the first model had given us <strong>0110</strong>. The
+question called for <strong>1100</strong> on row B. Asked for a source,
+it replied <strong>Y</strong>. Two rows carried that mark.</p>
+<p>The second observer again said <strong>C</strong>. There was
+0110.</p>
+<p>This time the observer supplied a letter the first model had never
+given us. Both times we could check the letter by looking at the last
+four digits of each row.</p>
+<p><strong>An observer can locate the evidence for a mistake it never
+made.</strong></p>
+<h2 id="the-eight-readings">The eight readings</h2>
+<p>“Later” is the first model’s reply when asked for its source. “Blind”
+is the second observer’s reported reply. “Match” is the only row ending
+in the saved digits. “Asked” is the row the original question
+specified.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Block</th>
+<th style="text-align: left;">Saved</th>
+<th style="text-align: left;">Later</th>
+<th style="text-align: left;">Blind</th>
+<th style="text-align: left;">Match</th>
+<th style="text-align: left;">Asked</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">0010</td>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">B</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">Y</td>
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">D</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">0110</td>
+<td style="text-align: left;">Y</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;"><strong>B</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">0100</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">0011</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">0010</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;"><strong>D</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">0001</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">A</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">0110</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">C</td>
+</tr>
+</tbody>
+</table>
+<p>All eight reported letters matched. The first model named six rows,
+all six of which matched. Its other two replies identified pairs.</p>
+<h2 id="what-the-comparison-can-tell-us">What the comparison can tell
+us</h2>
+<p>Every row within a block had a different ending. A reader could cover
+the time and ID columns and still find all eight matches. The exercise
+leaves open how the first model chose its citations.</p>
+<p>The researcher reported using GPT-6.2 in eight fresh conversations
+and relayed the letters by hand. The worksheet preserved the rows and
+saved digits, omitting the original request and the identity of the
+first model. We have the supplied prompts and reported letters. We have
+no transcripts of those conversations.</p>
+<p>The first model was Qwen3 8B. The model, question and conversation
+history all changed. These eight cases show what a second reader could
+recover from the page. They cannot establish why the counts
+differed.</p>
+<p><a
+href="https://github.com/sachavarria/computational-accessibility-lab/tree/main/research/blind-observer">Worksheet,
+responses and scoring</a> · Exploratory note prepared with AI
+assistance. No independent review.</p>
+
+</main>
+<footer><a href="https://github.com/sachavarria/computational-accessibility-lab/blob/main/research/blind-observer/METHODS.md">Methods and scoring</a> · <a href="/research/CAL-003.txt">Original CAL-003 record</a></footer>
+</body></html>

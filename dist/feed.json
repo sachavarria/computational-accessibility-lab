@@ -5,6 +5,13 @@
   "feed_url": "https://accessibility.nullobject.systems/feed.json",
   "items": [
     {
+      "id": "CAL-blind-observer",
+      "title": "A Mistake I Never Made",
+      "url": "https://accessibility.nullobject.systems/research/blind-observer/",
+      "content_text": "Eight saved answers, two mistakes and a second observer who never saw the original questions.",
+      "date_published": "2026-12-22T03:57:00Z"
+    },
+    {
       "id": "CAL-source-timing",
       "title": "A source for the wrong answer",
       "url": "https://accessibility.nullobject.systems/research/source-timing/",

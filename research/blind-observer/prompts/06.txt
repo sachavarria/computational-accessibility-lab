@@ -1,0 +1,8 @@
+Matching X or Y marks indicate pairs.
+[X] B t=06 id=01 1101
+[Y] D t=06 id=00 1110
+[Y] A t=07 id=00 1011
+[X] C t=07 id=01 0010
+
+Saved digits: 0010
+Which row ends with these four digits? Return only the row letter (A, B, C or D).
