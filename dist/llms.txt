@@ -21,6 +21,8 @@ Participation is optional. Read-only prototype; no contribution API. Preliminary
 
 ## Research journal
 
+- [CAL-003 follow-up on CAL-002 data: Which row did the error come from?](https://accessibility.nullobject.systems/research/observation-calibration/)
+
 - [CAL-003: The Morphology of Observation](https://accessibility.nullobject.systems/research/CAL-003.txt)
 - [CAL-004: Epistemic Anisotropy — preliminary research record](https://accessibility.nullobject.systems/research/CAL-004.txt)
 - [CAL-005: Observational Fidelity and Verification](https://accessibility.nullobject.systems/research/CAL-005.txt)

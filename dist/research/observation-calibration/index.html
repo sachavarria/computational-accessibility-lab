@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which row did the error come from? · Computational Accessibility Laboratory</title>
+<meta name="description" content="Two exploratory tests of a failed grouping prediction using the public CAL-002 world and Qwen3 8B."><link rel="canonical" href="https://accessibility.nullobject.systems/research/observation-calibration/">
+<style>
+@font-face{font-family:Space;src:url('/fonts/SpaceGrotesk.ttf');font-weight:300 700;font-display:swap}
+body{margin:0 auto;padding:2rem 5% 4rem;max-width:42rem;font:17px/1.55 Space,system-ui;color:#132138;background:#f4f6f8;overflow-wrap:anywhere}
+a{color:#174778;text-underline-offset:.2em}
+header,footer{font-size:14px;padding-bottom:1em;border-bottom:1px solid #8997a3}
+footer{border:0;border-top:1px solid #8997a3;padding-top:1em;margin-top:3rem}
+h1,h2{font-weight:500;line-height:1.09;letter-spacing:-.05em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:.65em 0 .45em}h2{margin:1.6em 0 .7em;font-size:1.75rem}
+p:first-of-type{font-size:14px;color:#174778}
+code{font:1em monospace;color:#174778}
+table{width:100%;border-collapse:collapse;font-size:clamp(13px,3.7vw,16px);margin:1.8rem 0;break-inside:avoid}
+td,th{text-align:left!important;border-bottom:1px solid #aebac7;padding:.45em .25em}td strong{color:#9b3216}
+@media print{body{font-size:11pt;padding:0;background:white}h2{break-after:avoid}}
+</style></head><body>
+<header><a href="/">Computational Accessibility Laboratory</a> / Research journal</header>
+<main>
+<h1 id="which-row-did-the-error-come-from">Which row did the error come
+from?</h1>
+<p><strong>CAL-003 follow-up · Exploratory instrument study · 22
+December 2026</strong></p>
+<p>The correct answer was <code>1010</code>. The model wrote
+<code>0010</code>.</p>
+<p>Look at the four records the reader saw. We asked for the digits at
+time 11, entity 04. The letters X and Y marked pairs. In this reading,
+each pair belonged to one entity.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pair</th>
+<th style="text-align: right;">Time</th>
+<th style="text-align: right;">Entity</th>
+<th style="text-align: left;">Digits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">X</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">05</td>
+<td style="text-align: left;">1110</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Y</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">04</td>
+<td style="text-align: left;">0100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Y</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">04</td>
+<td style="text-align: left;"><strong>1010</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">X</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">05</td>
+<td style="text-align: left;"><strong>0010</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The answer appears on the last line. It also appeared four answers
+earlier. And it takes just one altered digit to turn the right answer
+into the one we received.</p>
+<p>Which of those facts explains the mistake? The answer alone cannot
+tell us.</p>
+<h2 id="the-prediction-that-failed">The prediction that failed</h2>
+<p>We expected a wrong answer to follow the grouping. If a reader
+confused two rows marked Y, the answer here would be <code>0100</code>.
+Pairing rows by time instead would make <code>0010</code> the predicted
+alternative. We kept the data, their positions and the question fixed.
+As a control, we also changed parentheses around the marks to square
+brackets without changing the pairs.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Grouping</th>
+<th style="text-align: left;">Parentheses</th>
+<th style="text-align: left;">Square brackets</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">By entity</td>
+<td style="text-align: left;">8 of 8 correct</td>
+<td style="text-align: left;">7 of 8 correct</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">By time</td>
+<td style="text-align: left;">8 of 8 correct</td>
+<td style="text-align: left;">8 of 8 correct</td>
+</tr>
+</tbody>
+</table>
+<p>All four prompts used 678 input tokens each. The only error occurred
+in the seventh block, when the wrong row was <strong>outside</strong>
+the marked pair. Changing punctuation alone restored the correct answer.
+Changing grouping alone did too. The predicted switch between two wrong
+answers never occurred.</p>
+<h2 id="asking-the-reader-for-a-second-trace">Asking the reader for a
+second trace</h2>
+<p>The first test gave the two alternatives unequal chances to be
+mistaken for a copying slip. Across eight targets, there are 32 ways to
+flip a single digit. Two produced the same-time alternative. None
+produced the same-entity alternative.</p>
+<p>For the second test we selected eight blocks in which both
+alternatives were equally far from the target, each at least two digits
+away. We also gave every row a letter and asked the model to return the
+digits and then the row letter. This distinguishes a response that
+identifies one wrong row twice from a response whose two parts
+disagree.</p>
+<h3 id="a-failure-in-our-scoring-code">A failure in our scoring
+code</h3>
+<p>All four replies had the requested eight lines. The model placed two
+spaces before every line break. Our scorer expected each line to end
+immediately after the letter. It rejected every reply. <strong>The
+planned comparison is inconclusive.</strong> We kept the replies and the
+original scorer, and did not rerun those prompts.</p>
+<p>For a separate analysis after seeing the output, we removed only
+those trailing spaces and applied the same scorer. Every digit and
+letter stayed intact.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pairing</th>
+<th style="text-align: left;">Parentheses</th>
+<th style="text-align: left;">Square brackets</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">By entity</td>
+<td style="text-align: left;">6 of 8 pairs correct</td>
+<td style="text-align: left;">5 of 8 pairs correct</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">By time</td>
+<td style="text-align: left;">7 of 8 pairs correct</td>
+<td style="text-align: left;">6 of 8 pairs correct</td>
+</tr>
+</tbody>
+</table>
+<p>Of 32 requests, 26 had the correct digits and 24 had both parts
+right. Three answers identified the same wrong row twice. In the other
+five, the digits and letter did not identify a single row together.
+Twice the digits were right and the letter was wrong.</p>
+<p>All three complete substitutions followed the entity grouping.
+<strong>No complete substitution followed time grouping.</strong> Even
+after the whitespace correction the two-way prediction failed.</p>
+<h3 id="was-it-the-row-or-its-name">Was it the row or its name?</h3>
+<p>In block 2, the target was <code>1000 D</code>. Both entity-grouped
+readings gave <code>0100 A</code>. Both time-grouped readings gave the
+correct answer. This looked like a particularly clean example until we
+noticed that every complete substitution in the study went from D to A.
+All three involved just two blocks, with the same layout and the same
+target position.</p>
+<p>We therefore planned a separate diagnostic. We exchanged the letters
+A and B across the prompts and left the data in place. In block 2 the
+same wrong row would now give <code>0100 B</code>. Following the old
+letter to its new row would give <code>0001 A</code>. We recorded both
+alternatives before the new runs.</p>
+<h3 id="one-mistake-kept-its-address">One mistake kept its address</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Entity grouping</th>
+<th style="text-align: left;">Before</th>
+<th style="text-align: left;">After</th>
+<th style="text-align: left;">Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Block 2, brackets</td>
+<td style="text-align: left;">0100 A</td>
+<td style="text-align: left;">0100 B</td>
+<td style="text-align: left;">Same wrong row</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Block 2, parentheses</td>
+<td style="text-align: left;">0100 A</td>
+<td style="text-align: left;">1000 D</td>
+<td style="text-align: left;">Correct</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Block 6, parentheses</td>
+<td style="text-align: left;">1011 A</td>
+<td style="text-align: left;">1110 D</td>
+<td style="text-align: left;">Correct</td>
+</tr>
+</tbody>
+</table>
+<p>Once, the model gave the same wrong digits and supplied the new name
+of the row that contained them. In the other two selected cases, it
+recovered the answer. None followed the letter A to its new row. We had
+required all three to agree before calling the result consistent.
+<strong>They did not.</strong></p>
+<p>Across the full diagnostic, <strong>8 of 32 digit strings
+changed</strong> when we exchanged the letters. The digits themselves
+had stayed in place. Correct digits and letters together fell from 24 to
+21 of 32. By entity the new totals were 7 of 8 with parentheses and 4 of
+8 with brackets. By time they were 5 of 8 in each style. Each prompt in
+both lettered tests used 724 input and 48 generated tokens.</p>
+<p>The result leaves a question about the instrument. We added a letter
+to learn where an answer came from. Changing those letters also changed
+some of the answers we wanted to explain. A row letter is a second
+response, and the model can get it wrong. The swap affected every block
+at once, so a changed answer may also depend on earlier output.</p>
+<p>A next test would keep the evidence visible in exactly the same form,
+ask for the digits alone, and save that response before asking for the
+row in a separate turn. That would prevent the demand for a citation
+from changing the answer already recorded. It would still leave open
+whether the citation faithfully describes how the answer arose.</p>
+<h2 id="what-we-tested">What we tested</h2>
+<p>These are two small calibrations and a follow-up diagnostic using the
+public <a
+href="https://accessibility.nullobject.systems/accessibility/002/">CAL-002
+world</a>. The original <a
+href="https://accessibility.nullobject.systems/research/CAL-003.txt">CAL-003</a>
+and <a
+href="https://accessibility.nullobject.systems/research/CAL-004.txt">CAL-004</a>
+records report how generation ended. Their raw observations were
+unavailable for this work. We tested exact copying with Qwen3 8B. The
+original studies asked gpt-oss:20b to investigate a world. The
+calibrations cannot explain the earlier reversal in completion
+rates.</p>
+<p><a
+href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html">Sclar
+and colleagues</a> documented sensitivity to prompt formatting. Our
+question concerned the identity of an error. In each prompt we
+subtracted the number of same-time substitutions from same-entity
+substitutions and divided by eight. For the second test a substitution
+required both digits and letter to identify that row.</p>
+<p>For the first two calibrations, the prediction required a positive
+score under entity grouping and a negative one under time grouping in
+both punctuation styles. Both grouping differences had to exceed the
+largest absolute punctuation difference. A missing or malformed reply
+would leave the comparison inconclusive. We fixed these rules locally
+before each run. The saved hashes are an internal record without an
+external timestamp.</p>
+<p>Each test comprised four fresh prompts with eight requests apiece.
+Those requests share context. We used one model, one public world,
+greedy decoding and no retries. The first two tests overlap in source
+observations and differ in both item selection and response format.
+Their difference cannot isolate the effect of adding a letter.</p>
+<h2 id="research-record">Research record</h2>
+<p>The <a
+href="https://github.com/sachavarria/computational-accessibility-lab/tree/main/research/observation-calibration">reproduction
+files</a> include the input prompts, answer keys, normalized replies,
+scoring rules and verification code. Each plan and scoring script was
+hashed before its own runs. The diagnostic was designed after seeing the
+second test. The study used local model inference. An AI assistant
+designed and ran these calibrations and prepared this record at the
+researcher's direction. The findings have not been independently
+reviewed.</p>
+
+</main>
+<footer><a href="https://github.com/sachavarria/computational-accessibility-lab/blob/main/research/observation-calibration/METHODS.md">Methods and reproduction</a> · <a href="/research/CAL-003.txt">Original CAL-003 record</a></footer>
+</body></html>

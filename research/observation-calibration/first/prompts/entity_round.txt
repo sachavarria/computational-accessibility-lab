@@ -1,0 +1,50 @@
+For each numbered block, copy the four digits at the requested t and id.
+Matching letters mark pairs within a block. Return one four-digit string per block, in order, one per line. No commentary.
+Block 1
+(X) t=05 id=02 0011
+(X) t=04 id=02 0100
+(Y) t=04 id=03 1010
+(Y) t=05 id=03 0000
+Copy t=04 id=02
+Block 2
+(X) t=22 id=04 0100
+(Y) t=22 id=05 1010
+(Y) t=23 id=05 0000
+(X) t=23 id=04 1011
+Copy t=22 id=05
+Block 3
+(X) t=04 id=05 1100
+(Y) t=04 id=04 0100
+(Y) t=05 id=04 0010
+(X) t=05 id=05 0111
+Copy t=05 id=04
+Block 4
+(Y) t=04 id=06 1010
+(Y) t=05 id=06 1000
+(X) t=05 id=07 0000
+(X) t=04 id=07 0011
+Copy t=05 id=07
+Block 5
+(X) t=05 id=00 0110
+(X) t=04 id=00 1100
+(Y) t=04 id=01 1001
+(Y) t=05 id=01 1000
+Copy t=04 id=00
+Block 6
+(X) t=06 id=04 0100
+(Y) t=06 id=05 1010
+(Y) t=07 id=05 0000
+(X) t=07 id=04 1011
+Copy t=06 id=05
+Block 7
+(X) t=10 id=05 1110
+(Y) t=10 id=04 0100
+(Y) t=11 id=04 1010
+(X) t=11 id=05 0010
+Copy t=11 id=04
+Block 8
+(Y) t=08 id=04 0100
+(Y) t=09 id=04 0010
+(X) t=09 id=05 0101
+(X) t=08 id=05 1000
+Copy t=09 id=05

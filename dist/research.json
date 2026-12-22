@@ -25,6 +25,12 @@
           "status": "completed exploratory experiment; preliminary analysis"
         },
         {
+          "id": "CAL-003-calibration",
+          "title": "Which row did the error come from?",
+          "url": "https://accessibility.nullobject.systems/research/observation-calibration/",
+          "status": "Two exploratory tests of a failed grouping prediction using the public CAL-002 world and Qwen3 8B."
+        },
+        {
           "id": "CAL-004",
           "title": "CAL-004: Epistemic Anisotropy — preliminary research record",
           "url": "https://accessibility.nullobject.systems/research/CAL-004.txt",

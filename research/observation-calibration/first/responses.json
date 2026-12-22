@@ -1,0 +1,50 @@
+{
+  "tick_round": {
+    "text": "0100\n1010\n0010\n0000\n1100\n1010\n1010\n0101",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 678,
+      "total_tokens": 718,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "entity_square": {
+    "text": "0100\n1010\n0010\n0000\n1100\n1010\n0010\n0101",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 678,
+      "total_tokens": 718,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "tick_square": {
+    "text": "0100\n1010\n0010\n0000\n1100\n1010\n1010\n0101",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 678,
+      "total_tokens": 718,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "entity_round": {
+    "text": "0100\n1010\n0010\n0000\n1100\n1010\n1010\n0101",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 678,
+      "total_tokens": 718,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  }
+}

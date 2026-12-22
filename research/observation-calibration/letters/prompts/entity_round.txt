@@ -1,0 +1,49 @@
+In each block find the row at the requested t and id. Copy its four digits followed by a space and its row letter (A, B, C or D). Matching X or Y marks indicate pairs within each block. Return one line per block in order. No commentary.
+Block 1
+(X) C t=02 id=05 0100
+(X) A t=03 id=05 0010
+(Y) D t=03 id=04 1000
+(Y) B t=02 id=04 0000
+Copy t=03 id=05
+Block 2
+(X) A t=02 id=07 0001
+(Y) D t=02 id=06 1000
+(Y) B t=03 id=06 0100
+(X) C t=03 id=07 1101
+Copy t=02 id=06
+Block 3
+(X) B t=05 id=01 1000
+(Y) C t=05 id=00 0110
+(Y) A t=04 id=00 1100
+(X) D t=04 id=01 1001
+Copy t=04 id=00
+Block 4
+(Y) D t=05 id=03 0000
+(Y) C t=04 id=03 1010
+(X) B t=04 id=02 0100
+(X) A t=05 id=02 0011
+Copy t=04 id=02
+Block 5
+(X) D t=05 id=07 0000
+(X) C t=04 id=07 0011
+(Y) B t=04 id=06 1010
+(Y) A t=05 id=06 1000
+Copy t=04 id=07
+Block 6
+(X) A t=06 id=01 1101
+(Y) D t=06 id=00 1110
+(Y) B t=07 id=00 1011
+(X) C t=07 id=01 0010
+Copy t=06 id=00
+Block 7
+(X) D t=07 id=02 0100
+(Y) A t=07 id=03 1101
+(Y) B t=06 id=03 0001
+(X) C t=06 id=02 1000
+Copy t=06 id=03
+Block 8
+(Y) A t=08 id=01 1101
+(Y) B t=09 id=01 1010
+(X) C t=09 id=00 0110
+(X) D t=08 id=00 1100
+Copy t=09 id=00

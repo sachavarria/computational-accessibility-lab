@@ -1,0 +1,7 @@
+# Frozen calibration plan
+
+Before inspecting responses, retain the four prompts and the sign and control criteria from CAL-003.md. These are fixed public CAL-002 probes. The original observations and model settings are unavailable. Use this as a separate feasibility check on whether a real observer makes scorable mistakes. No raw CAL-003 response is reconstructed.
+
+Use Qwen/Qwen3-8B-GGUF, Q4_K_M, revision 7c41481f57cb95916b40956ab2f0b139b296d974, checksum d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785. Run llama.cpp b13586 CPU, stock model template, thinking off, greedy decoding, seed 3003, 128 new token ceiling, one user message per fresh context, no examples, tools or format constraints. Run each prompt once in saved trial order. Do not retry a bad answer. Record raw replies, token counts and stop reasons. Stop at four. A complete ceiling leaves the error hypothesis unresolved. If a response fails parsing, keep it and decline the directional comparison. Each prompt contains eight blocks. Blocks share context. Never report 32 independent trials.
+
+Secondary check if answers are valid: count exact same-block switches between the two specified distractors when the grouping changes, both predicted and reverse. Report changes after punctuation alone. Compare a blind transcriber flipping one uniformly chosen bit of the target to the opportunities for exact distractor matches, as a check on the specificity of the score. No significance test.

@@ -1,0 +1,9 @@
+# Matched calibration · recorded before inference
+
+Use the eight already selected public CAL-002 probes, in their saved order. No replacement, no fresh worlds. These observations overlap the first calibration. This is exploratory. Compare entity and time grouping crossed with parentheses and brackets. Keep order, target, letter labels and questions constant across conditions. Each block has four different values. Both specified alternatives are one line from the target and equally distant from it in bits, at least two flips. Each role uses each letter twice.
+
+A single wrong digit cannot produce either specified alternative. Ask for digits first and the row letter second. The letter identifies a record without repeating the coordinate from the question. Count evidence for a particular substitution only when digits and letter identify the same wrong record. Discordance is a separate outcome. A matching pair does not establish internal provenance.
+
+Primary prediction unchanged in direction. S = (joint same-entity errors minus joint same-time errors) / 8. For each punctuation style, require S(entity) > 0 > S(time). The smaller entity-minus-time contrast must exceed both absolute punctuation changes. Report digit, letter and joint accuracy, never treating items as independent trials. Ceiling leaves mechanism unresolved. Any cap, API failure or malformed response makes the contrast inconclusive. Preserve it. No retries or tuning.
+
+Run exactly four fresh local prompts using the prior infer.py, Qwen3 8B Q4_K_M, llama.cpp b13586, thinking off, temperature 0, seed 3003, 128 new tokens, no history. The four conditions use the same response format. New items and letter reporting change together relative to the first pilot, so differences between pilots cannot be attributed to either separately.

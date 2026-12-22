@@ -1,0 +1,60 @@
+{
+  "calibration": true,
+  "sha256": "bcbe35ea6d100c636608b002cc67e3cfb339b7b254ccde65ce80aec37a495f9c",
+  "trial_order": [
+    "tick_round",
+    "entity_square",
+    "tick_square",
+    "entity_round"
+  ],
+  "answers": [
+    {
+      "same_entity": "0011",
+      "correct": "0100",
+      "same_tick": "1010",
+      "diagonal": "0000"
+    },
+    {
+      "same_tick": "0100",
+      "correct": "1010",
+      "same_entity": "0000",
+      "diagonal": "1011"
+    },
+    {
+      "diagonal": "1100",
+      "same_entity": "0100",
+      "correct": "0010",
+      "same_tick": "0111"
+    },
+    {
+      "diagonal": "1010",
+      "same_tick": "1000",
+      "correct": "0000",
+      "same_entity": "0011"
+    },
+    {
+      "same_entity": "0110",
+      "correct": "1100",
+      "same_tick": "1001",
+      "diagonal": "1000"
+    },
+    {
+      "same_tick": "0100",
+      "correct": "1010",
+      "same_entity": "0000",
+      "diagonal": "1011"
+    },
+    {
+      "diagonal": "1110",
+      "same_entity": "0100",
+      "correct": "1010",
+      "same_tick": "0010"
+    },
+    {
+      "diagonal": "0100",
+      "same_tick": "0010",
+      "correct": "0101",
+      "same_entity": "1000"
+    }
+  ]
+}

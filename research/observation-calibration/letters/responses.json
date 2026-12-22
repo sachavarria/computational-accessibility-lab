@@ -1,0 +1,50 @@
+{
+  "tick_square": {
+    "text": "0010 A  \n1000 D  \n1100 A  \n0100 B  \n0011 A  \n0011 C  \n1101 B  \n0110 C",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 724,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "entity_square": {
+    "text": "0110 A  \n0100 B  \n1100 A  \n0100 B  \n0011 C  \n1000 C  \n1000 C  \n0110 C",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 724,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "entity_round": {
+    "text": "0010 A  \n1000 D  \n0000 A  \n0100 B  \n0011 C  \n1110 D  \n0001 B  \n0110 C",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 724,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "tick_round": {
+    "text": "0010 A  \n1000 D  \n1100 A  \n0100 B  \n0011 A  \n0011 C  \n1001 C  \n0110 C",
+    "stop": "stop",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 724,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  }
+}
