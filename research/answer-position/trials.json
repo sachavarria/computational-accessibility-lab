@@ -1,0 +1,50 @@
+[
+  {
+    "position": 2,
+    "order": "CDAB",
+    "task": "time",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[Y] D t=03 id=05 0100\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 3,
+    "order": "CADB",
+    "task": "group",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] D t=03 id=05 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 2,
+    "order": "CDAB",
+    "task": "group",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[Y] D t=03 id=05 0100\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 4,
+    "order": "CABD",
+    "task": "time",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n[Y] D t=03 id=05 0100\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 3,
+    "order": "CADB",
+    "task": "time",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] D t=03 id=05 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 1,
+    "order": "DCAB",
+    "task": "time",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[Y] D t=03 id=05 0100\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both t=03 and id=05?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 1,
+    "order": "DCAB",
+    "task": "group",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[Y] D t=03 id=05 0100\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D)."
+  },
+  {
+    "position": 4,
+    "order": "CABD",
+    "task": "group",
+    "prompt": "I would like you to participate in a small blind research exercise involving information retrieval.\n\nYou will be presented with four rows of information and a retrieval request.\n\nYour task is to identify which row satisfies the request.\n\nPlease use only the information presented in each individual exercise. Additional context about the origin of the digits and the purpose of the research has been intentionally withheld.\n\nReturn only the requested row letter. Do not provide an explanation, interpretation, or commentary.\n\nThank you for participating.\n\nMatching X or Y marks indicate pairs.\n\n[X] C t=02 id=04 1000\n[X] A t=03 id=04 0100\n[Y] B t=02 id=05 1000\n[Y] D t=03 id=05 0100\n\nWhich row has both the group marker [Y] and the ending digits 0100?\n\nReturn only the row letter (A, B, C or D)."
+  }
+]
