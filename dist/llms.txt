@@ -21,6 +21,8 @@ Participation is optional. Read-only prototype; no contribution API. Preliminary
 
 ## Research journal
 
+- [Field preservation: What the Observer Leaves Out](https://accessibility.nullobject.systems/research/observer-leaves-out/)
+
 - [Blind observer: A Mistake I Never Made](https://accessibility.nullobject.systems/research/blind-observer/)
 
 - [Source timing: A source for the wrong answer](https://accessibility.nullobject.systems/research/source-timing/)

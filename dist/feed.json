@@ -5,6 +5,13 @@
   "feed_url": "https://accessibility.nullobject.systems/feed.json",
   "items": [
     {
+      "id": "CAL-observer-leaves-out",
+      "title": "What the Observer Leaves Out",
+      "url": "https://accessibility.nullobject.systems/research/observer-leaves-out/",
+      "content_text": "Two accounts preserve four values each. What survives in each reading of the same table?",
+      "date_published": "2026-12-22T04:46:00Z"
+    },
+    {
       "id": "CAL-blind-observer",
       "title": "A Mistake I Never Made",
       "url": "https://accessibility.nullobject.systems/research/blind-observer/",

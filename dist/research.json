@@ -25,6 +25,12 @@
           "status": "completed exploratory experiment; preliminary analysis"
         },
         {
+          "id": "CAL-observer-leaves-out",
+          "title": "What the Observer Leaves Out",
+          "url": "https://accessibility.nullobject.systems/research/observer-leaves-out/",
+          "status": "Two accounts preserve four values each. What survives in each reading of the same table?"
+        },
+        {
           "id": "CAL-blind-observer",
           "title": "A Mistake I Never Made",
           "url": "https://accessibility.nullobject.systems/research/blind-observer/",

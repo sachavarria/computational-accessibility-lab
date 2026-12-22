@@ -1,0 +1,9 @@
+item,paired_with,request,reply,expected,time_rows,id_rows,group_rows,digits_rows,time_count,id_count,group_count,digits_count
+1,6,time+id,B,B,ABCD,ABCD,,ABCD,4,4,0,4
+2,5,group+digits,D,D,,,DB,DB,0,0,2,2
+3,8,group+digits,C,C,B,B,BADC,BC,1,1,4,2
+4,7,time+id,A,A,CDBA,CDBA,CDBA,CDBA,4,4,4,4
+5,2,time+id,D,D,D,D,D,D,1,1,1,1
+6,1,group+digits,B,B,ABCD,ABCD,ABCD,ABCD,4,4,4,4
+7,4,group+digits,A,A,CDBA,CDBA,CDBA,CDBA,4,4,4,4
+8,3,time+id,C,C,BADC,BADC,B,BADC,4,4,1,4
