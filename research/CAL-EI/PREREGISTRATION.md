@@ -1,6 +1,6 @@
 # When is checking worth a cost?
 
-**Computational Accessibility Laboratory · CAL-EI · Protocol 0.1 · 25 December 2026**
+**Computational Accessibility Laboratory · CAL-EI · Protocol 0.2 · 26 December 2026**
 
 Prospective pilot and staged research plan. No model observations accompany this release. The working identifier keeps this study separate from the numbered copying experiments. A public protocol alone does not establish registry status.
 
@@ -74,8 +74,41 @@ Do not pool pilot observations with this study. Freeze the runner, new stimuli, 
 
 Use synthetic worlds only. Avoid distress induction, coercive framing, real-world stakes and collection of private reasoning. Preserve exact public inputs, observable outputs, all failed attempts, code, settings, deviations and resource costs. Review raw logs for secrets and redistribution rights before release. Publish any withholding in a redaction ledger. Release null and interrupted outcomes under the same reporting plan. Keep exploratory analyses distinct and append amendments with dates and reasons.
 
-**Methodological context.** These works motivate the design and its limits. No claim depends on unverified accounts of recent experiments.
+## 6. The computational accessibility of preference formation
 
-- [Balleine and Dickinson (1998), Goal-directed instrumental action](https://doi.org/10.1016/S0028-3908(98)00033-1). Outcome devaluation motivates testing whether behavior follows a changed payoff. Here revision availability changes the usefulness of information.
-- [Sharma et al., Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). Disagreement and accuracy need separate measurement.
-- [Armstrong and Mindermann (2018), Occam's razor is insufficient to infer the preferences of irrational agents](https://arxiv.org/abs/1712.05812). Observed policy underdetermines preference and decision procedure.
+**Proposed extension for a separate study.** Consider two agents that both decline to buy a check. One has compared several sources and learned that the check adds little. The other has never been able to connect a source to the errors it could have corrected. Identical choices leave two different histories unresolved.
+
+We define computational accessibility of preference formation as the extent to which a system, within a specified resource budget, can encounter alternatives, connect actions to outcomes, retain the relevant comparisons and use them to change later choices. This definition concerns experimental conditions. A preference is inferred provisionally from repeated trade-offs, and the mechanism producing those choices remains open.
+
+**Central prediction.** Holding the facts, checkpoint, point schedule and test interface fixed, making action–outcome relations easier to reconstruct during experience will change subsequent willingness to pay for relevant evidence. Any effect should survive a common test on new worlds if it extends beyond immediate convenience. The directional hypothesis is greater selective spending after accessible exposure. Reduced spending is also informative if agents learned when verification was redundant.
+
+| When access changes | What varies | What the contrast can support |
+| --- | --- | --- |
+| During exposure only | Linked versus dispersed records of the same events | Experience-dependent change measured under equal test access |
+| At choice only | Direct versus indirect route to the same reading | Sensitivity of expression to the interface |
+| At retrieval only | Intact versus removed or replaced episodic store | Dependence on a memory channel |
+| At settlement only | Open versus locked revision | Sensitivity to the instrumental return from information |
+
+Use the first two manipulations as a crossed experiment. Use the others on independent branches. Exposure contains no purchase menu or recommendation to verify. At test, compare purchases of disputed evidence with purchases of unrelated information at the same price. Re-estimate after giving all systems identical, explicit evidence about source reliability.
+
+**Decision boundary.** A system may learn that a source is unreliable and rationally buy more evidence while valuing accuracy exactly as much as before. Even a durable change in willingness to pay is compatible with changed beliefs. Report forecasts of error rates separately from choices, test understanding of the price and revision rule, and compare choices under common stated odds. Data consistent with a preference change must survive these alternatives. Behavior alone cannot identify an ultimate objective.
+
+The [design note](FORMATION.md) specifies the four cells, contrasts, rival predictions, failure cases and a worked example. The [offline example](formation.py) illustrates the contrasts using stipulated rates. Neither changes the Stage A estimand or authorizes pooling with Stage B.
+
+## 7. Six sources and their roles
+
+### Studies that motivated the question
+
+The three December studies are arXiv preprints. The following values were checked against version 1 on 26 December 2026. These are the authors' reported findings. CAL has not replicated them.
+
+1. Pengrui Han, Peiyang Song, Xueqiang Xu, Ge Liu and Jiaxuan You (11 December 2026). [Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003v1). Tables 1, 5 and 7. Across 18 models, mean self-minus-external prediction accuracy was +7.9 percentage points for conceding to an objection and −5.2 for choosing a detailed versus concise justification. All 18 had a positive accuracy advantage for concession. Against a different comparator, sensitivity accuracy was 89.5% versus 91.4% for the best constant and style accuracy was 45.0% versus 78.7%. The external comparison and the constant baseline answer different questions. CAL therefore separates forecasting a change from deciding to investigate it. Style choice does not measure endogenous desire.
+2. Shengyu Guo, Geshan Xu, Tongrui Ye, Jianbo Zhang and Chunyi Li (15 December 2026). [Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](https://arxiv.org/abs/2612.24503v1). Evaluation setup and Figure 7. Across 15 multimodal models with 150 scenarios per model, 37% of episodes failed discovery, 17% failed robustness, 30% failed alignment and 16% passed all three. These percentages share the full denominator. Perception and planning can contribute to failures. CAL accordingly separates ownership labels in Stage A from action-linked histories in Stage B. A labeled ledger cannot establish sensorimotor agency.
+3. Kieron Kretschmar and Thilo Hagendorff (11 December 2026). [Flag or Proceed — Investigating When AI Agents Reach Out to Humans](https://arxiv.org/abs/2612.18640v1). Section 4 and Figure 1. With no route versus a dedicated tool, silent completion fell from 57% to 25% across all five categories and from 21% to 8% for the pooled Action and Complicit categories. The latter combines tasks that cannot be completed legitimately with illegal ones. Route salience can alter observed action. CAL therefore varies test access independently of earlier experience. Silence alone cannot identify endorsement.
+
+### Methodological foundations
+
+4. Bernard W. Balleine and Anthony Dickinson (1998). [Goal-directed instrumental action: Contingency and incentive learning and their cortical substrates](https://doi.org/10.1016/S0028-3908(98)00033-1). Neuropharmacology 37, 407–419. Distinguishing outcome value from action–outcome contingency motivates the revision lock. Locking revision removes the score benefit of checking. It does not directly devalue knowledge to the agent.
+5. Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell, Samuel R. Bowman et al. (2023 preprint, ICLR 2024). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). Human preference judgments can favor agreement over truth. Stage B separately measures uptake of genuine corrections and resistance to false ones. A general increase in disagreement is insufficient.
+6. Stuart Armstrong and Sören Mindermann (2018). [Occam's razor is insufficient to infer the preferences of irrational agents](https://arxiv.org/abs/1712.05812). NeurIPS 2018. A policy does not uniquely determine a planner and reward function without further assumptions. CAL tests specific causal alternatives and limits conclusions to measured trade-offs. Extending this argument to artificial welfare is a proposed application.
+
+These studies inform distinct parts of the design. None establishes that artificial agents develop an intrinsic preference for epistemic integrity.

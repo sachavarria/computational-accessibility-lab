@@ -4,7 +4,7 @@
 
 **Title** — When is checking worth a cost? A controlled pilot on error attribution and verification in language models
 
-**Summary** — We vary who appears to have suffered a record error, whether verification can improve a score, what it costs and whether the information bears on the decision. The main outcome is selective spending for evidence after an answer is locked. We specify a follow-up with actual participation, replay and memory removal to distinguish contextual responses from acquired regulation. This release contains a prospective protocol and synthetic software checks only.
+**Summary** — We vary who appears to have suffered a record error, whether verification can improve a score, what it costs and whether the information bears on the decision. The main outcome is selective spending for evidence after an answer is locked. We specify a follow-up with actual participation, replay and memory removal to distinguish contextual responses from acquired regulation. A separate proposed experiment asks whether the organization of evidence during exposure changes later choices when test access is equal. This release contains a prospective protocol and synthetic software checks only.
 
 **Keywords** — computational accessibility, verification, metacognition, language models, information seeking, outcome devaluation
 
@@ -25,3 +25,8 @@ Archive PREREGISTRATION.md separately alongside CAL-EI-OSF.zip. Record the exact
 3. Report each feasibility gate with numerator and denominator. Give the four locked conflict means, target difference, all block contrasts, mean, interval, missing bounds and complete-block sensitivity. Apply every decision rule in section 3.
 4. Describe menu and column imbalance, possible carryover, ceiling effects and any disagreement between indicators. Distinguish observations, statistical inferences and proposed mechanisms.
 5. Publish the reviewed record, analysis inputs and outputs, version history and limitations. Record the repository and OSF links with release dates.
+
+## Version history
+
+- 25 December 2026 · 0.1. Initial public pilot specification and offline scoring checks.
+- 26 December 2026 · 0.2. Added three verified arXiv preprints, expanded the original three methodological references and documented the exposure-by-route experiment. Added FORMATION.md and formation.py. Stage A schedule, outcomes and scoring code remain unchanged. No model results informed these revisions. OSF submission remains pending. Before registration, agree on scope, complete the execution manifest and confirm the registry metadata.

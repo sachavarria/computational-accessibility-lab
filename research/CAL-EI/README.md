@@ -1,10 +1,16 @@
 # When is checking worth a cost?
 
-Computational Accessibility Laboratory · CAL-EI v0.1 · Prospective methods release
+Computational Accessibility Laboratory · CAL-EI v0.2 · Prospective methods release
 
 [Read the protocol](PREREGISTRATION.md) · [Inspect the pilot](pilot.py) · [Review the reporting plan](RECORD.md)
 
 If a model spends three points to check a disputed answer it can no longer change, what explains the purchase? This pilot separates the effect of assigning a recorded error to oneself from the usefulness of checking. A subsequent study would test learning through participation. The pilot can be useful for evaluating how interfaces encourage unnecessary checks or discourage useful ones.
+
+## Computational accessibility of preference formation
+
+[Read the design note](FORMATION.md) or run `python3 formation.py` for the worked contrasts. The example checks equivalence of two representations and uses hypothetical changes in purchasing. The proposal separates access during experience from access at the time of choice. Neither follow-up is part of the Stage A pilot.
+
+[Download the OSF archive](https://raw.githubusercontent.com/sachavarria/computational-accessibility-lab/main/research/CAL-EI/CAL-EI-OSF.zip) · [View the previous release](https://github.com/sachavarria/computational-accessibility-lab/tree/a4fe5e1c880f1dea5f2283f19fe0527df5c468a0/research/CAL-EI)
 
 ## Reproduce the offline checks
 
@@ -24,8 +30,8 @@ This release supplies a generator, scoring functions and primary analysis. It co
 
 ## Provenance
 
-The research question originated in CAL's investigation of recursive self-knowledge. OpenAI Codex assisted with design, drafting, implementation and synthetic testing. The account of recent studies that prompted the question was excluded as an evidentiary source pending verification. No private correspondence or conversational transcript forms part of the dataset.
+The research question originated in CAL's investigation of recursive self-knowledge. OpenAI Codex assisted with design, drafting, implementation and synthetic testing. The three motivating preprints were checked against arXiv v1 and added alongside the three methodological references in section 7. No private correspondence or conversational transcript forms part of the dataset.
 
-Suggested citation — Computational Accessibility Laboratory. *When is checking worth a cost?* CAL-EI v0.1, prospective protocol and offline pilot materials, 2026. Cite the exact repository commit and add the registry identifier only when issued.
+Suggested citation — Computational Accessibility Laboratory. *When is checking worth a cost?* CAL-EI v0.2, prospective protocol and offline pilot materials, 2026. Cite the exact repository commit and add the registry identifier only when issued.
 
-Version 0.1 separates the supplied-history pilot from the future learning experiment. No new licensing terms are assigned by this release.
+Version 0.2 adds a separate study of the conditions under which preferences can form. The original protocol (v0.1) separates the supplied-history pilot from the future learning experiment. No new licensing terms are assigned by this release.
