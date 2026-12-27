@@ -182,4 +182,4 @@ Slovic, P. (1995). [The construction of preference](https://doi.org/10.1037/0003
 
 ### Research note
 
-This working draft develops a question proposed by the Computational Accessibility Laboratory. OpenAI Codex assisted with drafting, argument development and preparation. The examples are hypothetical. No new agent data are reported. The proposed study is distinct from the [CAL-EI protocol](https://github.com/sachavarria/computational-accessibility-lab/tree/b59b82526617217bd608de83ae1eedff6beedbf0/research/CAL-EI). This document is open for discussion and has not been submitted to OSF or peer reviewed.
+This working draft develops a question proposed by the Computational Accessibility Laboratory. Astra, an AI research assistant, contributed to developing the argument, drafting the manuscript, and preparing the working paper. The examples are hypothetical. No new agent data are reported. The proposed study is distinct from the [CAL-EI protocol](https://github.com/sachavarria/computational-accessibility-lab/tree/b59b82526617217bd608de83ae1eedff6beedbf0/research/CAL-EI). This document is open for discussion and has not been submitted to OSF or peer reviewed.

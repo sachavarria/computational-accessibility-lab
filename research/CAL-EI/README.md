@@ -30,7 +30,7 @@ This release supplies a generator, scoring functions and primary analysis. It co
 
 ## Provenance
 
-The research question originated in CAL's investigation of recursive self-knowledge. OpenAI Codex assisted with design, drafting, implementation and synthetic testing. The three motivating preprints were checked against arXiv v1 and added alongside the three methodological references in section 7. No private correspondence or conversational transcript forms part of the dataset.
+The research question originated in CAL's investigation of recursive self-knowledge. Astra, an AI research assistant, contributed to the study design, drafting, implementation, and synthetic testing. The three motivating preprints were checked against arXiv v1 and added alongside the three methodological references in section 7. No private correspondence or conversational transcript forms part of the dataset.
 
 Suggested citation — Computational Accessibility Laboratory. *When is checking worth a cost?* CAL-EI v0.2, prospective protocol and offline pilot materials, 2026. Cite the exact repository commit and add the registry identifier only when issued.
 
